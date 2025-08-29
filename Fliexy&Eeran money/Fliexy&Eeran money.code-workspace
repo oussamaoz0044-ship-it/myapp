@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"Codegeex.GenerationPreference": "line by line",
+		"Codegeex.Chat.LanguagePreference": "English",
+		"Codegeex.SidebarUI.LanguagePreference": "English",
+		"Codegeex.Comment.LanguagePreference": "English",
+		"Codegeex.RepoIndex": true
+	}
+}
